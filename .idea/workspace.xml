@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="76851f7e-0ceb-41c9-9f32-eb31ae8b75ee" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/TP6_SpringBoot_Swagger-main.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/src/main/java/com/example/studentmanagement/Tp6SpringBootSwaggerApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/src/main/java/com/example/studentmanagement/controller/StudentController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/src/main/java/com/example/studentmanagement/entities/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/src/main/java/com/example/studentmanagement/repository/StudentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/src/main/java/com/example/studentmanagement/service/StudentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/src/test/java/com/example/studentmanagement/Tp6SpringBootSwaggerApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6_SpringBoot_Swagger-main/src/test/java/com/example/studentmanagement/controller/StudentControllerTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="358qjDxh3citiikmCujQ7PN6loB" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.StudentControllerTest.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="76851f7e-0ceb-41c9-9f32-eb31ae8b75ee" name="Changes" comment="" />
+      <created>1762502179717</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762502179717</updated>
+    </task>
+    <servers />
+  </component>
+</project>
